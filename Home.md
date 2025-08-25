@@ -2,12 +2,15 @@
 📌 Cenário de Negócio / Concepção
 
 **1. O problema ou oportunidade percebida**
+
 Oportunidade de disponibilizar uma plataforma que reúna informações de diversas competições em um único ambiente.
 
 **2. A razão ou justificativa para esta demanda**
+
 Atender à necessidade de simplificação da experiência de organizadores (na gestão e divulgação de eventos) e de participantes (na busca e acompanhamento dos torneios).
 
 **3. Descrição sucinta do produto de software**
+
 Um sistema web que permite a divulgação de torneios, contendo descrição, inscrições, datas, locais e categorias. Além disso, envia notificações sobre atualizações e novos eventos.
 
 **4. Clientes, usuários e demais envolvidos/impactados**
@@ -81,7 +84,7 @@ Pós-condições:
 
 O torneio é registrado no sistema e aparece como disponível para inscrição.
 
-Fluxo principal:
+**Fluxo principal:**
 
 O organizador acessa a função "Criar Torneio".
 
@@ -99,7 +102,7 @@ O organizador confirma.
 
 O sistema registra o torneio e exibe-o como disponível.
 
-Fluxos alternativos:
+**Fluxos alternativos:**
 
 A1 – Categoria não selecionada
 
@@ -113,7 +116,7 @@ A2 – Dados incompletos
 
 5b. O organizador completa os dados e retorna ao fluxo principal.
 
-Fluxos de exceção:
+**Fluxos de exceção:**
 
 E1 – Falha na conexão ou no banco de dados
 
