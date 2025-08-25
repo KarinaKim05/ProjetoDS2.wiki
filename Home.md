@@ -1,4 +1,4 @@
-TG1 – Cenário de Negócio, Concepção do Sistema e Modelo de Caso de Uso
+# TG1 – Cenário de Negócio, Concepção do Sistema e Modelo de Caso de Uso
 📌 Cenário de Negócio / Concepção
 
 **1. O problema ou oportunidade percebida**
@@ -28,7 +28,7 @@ Confiabilidade (torneios sempre atualizados).
 
 Acessibilidade (acesso multiplataforma).
 
-🎯 Modelo de Caso de Uso
+## 🎯 Modelo de Caso de Uso
 **1. Identificação de casos de uso por ator**
 
 Organizador
@@ -65,7 +65,7 @@ Realizar inscrição: Participante seleciona torneio e insere dados pessoais par
 Acompanhar torneios: Participante consulta andamento e resultados dos torneios em que está inscrito.
 
 
-**3. Caso de uso crítico (completo)**
+### **3. Caso de uso crítico (completo)**
 
 📌 Caso de uso: Criar torneio
 
@@ -121,6 +121,6 @@ E1 – Falha na conexão ou no banco de dados
 
 7b. O sistema exibe mensagem de erro e orienta tentar novamente.
 
-4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+#### **4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.**
 
 <img width="900" height="543" alt="Captura de Tela 2025-08-25 às 13 57 11" src="https://github.com/user-attachments/assets/18ba5241-080b-4c6a-a10d-bd1a661efe39" />
